@@ -1,2 +1,2 @@
 # webpage-project
-This repo contains about webpage 
+This repo contains about webpage using HTML and CSS
